@@ -152,17 +152,19 @@ function pip(v,src,go){
   const isOn=()=>v.webkitPresentationMode==='picture-in-picture'||document.pictureInPictureElement===v;
   const play=()=>v.play().catch(()=>{}), set=u=>{ if(v.isConnected){ v.src=u; v.load(); play() } };
   const stop=()=>{ timers.forEach(clearTimeout); timers=[]; busy=false };
-  const open=()=>{ stop(); go.target?window.open(go.href,go.target,'noopener'):location.href=go.href };
+  const open=()=>{ stop(); location.href=go.href };
   // 整段先下载好再放，切到别的 App 后不用再联网
   fetch(src).then(r=>{if(!r.ok)throw 0;return r.blob()}).then(b=>set(URL.createObjectURL(new Blob([b],{type:'video/mp4'}))),()=>set(src));
   let shown=false; v.addEventListener('enterpictureinpicture',()=>{shown=true;try{v.currentTime=0}catch(e){}}); // 从第 1 步开始放
   for(const e of ['leavepictureinpicture','webkitpresentationmodechanged']) v.addEventListener(e,()=>{if(!isOn()){v.muted=true;play()}});
   go.onclick=ev=>{ plain();
     if(isOn()||!can()) return;
-    ev.preventDefault(); if(busy) return; busy=true; shown=false;
+    if(!PC) ev.preventDefault(); // 电脑上链接自己会另开一页，这个页面还在，小窗不会关
+    if(busy) return; busy=true; shown=false;
     v.muted=false; v.play().catch(()=>{v.muted=true;play()});
     // 必须在点击里直接叫，手机才让开
     try{ if(wk) v.webkitSetPresentationMode('picture-in-picture'); else v.requestPictureInPicture().catch(()=>{shown=true}) }catch(e){ shown=true }
+    if(PC){ busy=false; return }
     // 苹果把一次点击的授权带给 1 秒内的定时器，过了就打不开 App，所以都要在点击里排好
     for(const ms of [250,350,450,550,650,750,850]) timers.push(setTimeout(()=>{if(shown)open()},ms));
     timers.push(setTimeout(open,950)) };
