@@ -232,7 +232,7 @@ function view(x){
   const url=s.app?appLink(s.app):s.mail?'mailto:'+s.mail:s.link?c[s.link]:s.reg?c.reg:'';
   const dead=!url, off=s.app?(PC?'请用手机打开这个页面':'这个预览里打不开 App'):'链接待补';
   const has=s.p?V[x.id+'-'+i]:'', vid=pipErr?'':has, bad=!!(has&&pipErr), why=s.why?reason:'', nb=t=>t.replace(/&/g,'&amp;');
-  const tgt=s.reg||s.web||framed?' target="_blank"':''; // 去注册网页时另开一页，小窗才不会跟着关
+  const tgt=s.reg||s.web||framed||PC?' target="_blank"':''; // 去注册网页时另开一页，小窗才不会跟着关
   let st=s.steps0&&(s.link?!c[s.link]:!code)?s.steps0:s.steps;
   if(!vid) st=st.map(t=>t.replace('先打开提示小窗，再点按钮','点按钮').replace('照着小窗',''));
   st=st.map(t=>t.replace('{填}',vid?'邀请码照着小窗手打进去，理由那一栏长按粘贴，点「提交」。':'先粘贴邀请码。再回到这个页面点「复制理由」，回欧易粘贴，点「提交」。'));
