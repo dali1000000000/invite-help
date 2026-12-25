@@ -158,13 +158,14 @@ function pip(v,src,go){
   let shown=false; v.addEventListener('enterpictureinpicture',()=>{shown=true;try{v.currentTime=0}catch(e){}}); // 从第 1 步开始放
   for(const e of ['leavepictureinpicture','webkitpresentationmodechanged']) v.addEventListener(e,()=>{if(!isOn()){v.muted=true;play()}});
   go.onclick=ev=>{ plain();
-    if(isOn()||!can()) return;
-    if(!PC) ev.preventDefault(); // 电脑上链接自己会另开一页，这个页面还在，小窗不会关
-    if(busy) return; busy=true; shown=false;
+    if(PC||isOn()||!can()) return; // 电脑上没有 App，直接开网页
+    ev.preventDefault(); if(busy) return; busy=true; shown=false;
+    // 安卓的 Chrome 叫一次小窗就把这次点击的授权用掉，所以要先打开 App，再叫小窗
+    if(!IOS) open();
     v.muted=false; v.play().catch(()=>{v.muted=true;play()});
     // 必须在点击里直接叫，手机才让开
     try{ if(wk) v.webkitSetPresentationMode('picture-in-picture'); else v.requestPictureInPicture().catch(()=>{shown=true}) }catch(e){ shown=true }
-    if(PC){ busy=false; return }
+    if(!IOS) return;
     // 苹果把一次点击的授权带给 1 秒内的定时器，过了就打不开 App，所以都要在点击里排好
     for(const ms of [250,350,450,550,650,750,850]) timers.push(setTimeout(()=>{if(shown)open()},ms));
     timers.push(setTimeout(open,950)) };
