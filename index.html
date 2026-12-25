@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<title>补邀请码</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+:root{color-scheme:light;--bg:#fff;--ink:#111;--mut:#555;--line:#dcdcdc;--tint:#f3f3f3;--btn:#111;--btnt:#fff;--warn:#fff1c9}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#111;--ink:#f4f4f4;--mut:#b4b4b4;--line:#383838;--tint:#1f1f1f;--btn:#f4f4f4;--btnt:#111;--warn:#3b2f08}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#111;--ink:#f4f4f4;--mut:#b4b4b4;--line:#383838;--tint:#1f1f1f;--btn:#f4f4f4;--btnt:#111;--warn:#3b2f08}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 -apple-system,BlinkMacSystemFont,"PingFang SC","HarmonyOS Sans SC","Noto Sans SC","Microsoft YaHei",sans-serif;overflow-x:clip;-webkit-text-size-adjust:100%}
+.in{max-width:640px;margin:0 auto;padding-inline:20px}
+h1{font-size:clamp(27px,8.4vw,34px);line-height:1.15;margin:0;font-weight:800}
+h2{font-size:26px;line-height:1.25;margin:0 0 18px;font-weight:800}
+h3{font-size:17px;margin:32px 0 8px;font-weight:700}
+p{margin:0}a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid #2b6cff;outline-offset:2px}
+.top{padding-block:36px 22px}.top p{margin-top:8px;color:var(--mut)}
+.row{display:block;text-decoration:none}
+.row .in{display:grid;grid-template-columns:52px 1fr 20px;gap:14px;align-items:center;min-height:92px}
+.row img,.hd img{width:52px;height:52px;border-radius:12px;display:block}
+.row b{font-size:22px;line-height:1.2;display:block}.row span{font-size:16px;line-height:1.4;display:block}
+.row i{font-style:normal;font-size:26px}
+.hd{padding:14px 0 20px}
+.back{display:inline-flex;align-items:center;min-height:44px;text-decoration:none;font-size:16px}
+.nm{display:flex;gap:14px;align-items:center;margin:4px 0 18px}.nm p{font-size:16px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px}
+.tabs button{min-height:46px;padding:0 15px;border:1.5px solid currentColor;border-radius:23px;background:none;font-size:16px;font-weight:600}
+.main{padding-block:26px 8px}
+.code{display:grid;grid-template-columns:1fr auto;gap:12px;align-items:center;background:var(--tint);border-radius:14px;padding:14px 14px 14px 18px;margin-bottom:14px}
+.code small{display:block;font-size:14px;color:var(--mut)}.code b{font-size:28px;line-height:1.25;overflow-wrap:anywhere}
+.code b.no{font-size:20px;color:var(--mut)}
+.code button{min-height:46px;padding:0 18px;border-radius:12px;border:1.5px solid var(--ink);background:var(--bg);font-weight:600;font-size:16px}
+.go,.alt{display:flex;align-items:center;justify-content:center;text-align:center;min-height:58px;padding:10px 16px;border-radius:14px;text-decoration:none;font-weight:700;font-size:18px;line-height:1.35}
+.go{background:var(--btn);color:var(--btnt)}.go[aria-disabled]{background:var(--line);color:var(--ink)}
+.alt{margin-top:10px;border:1.5px solid var(--ink);font-size:17px;font-weight:600;min-height:54px}
+.pip{display:grid;grid-template-columns:152px 1fr;gap:14px;align-items:center;margin-bottom:14px;font-size:16px;line-height:1.45}
+.pip video{width:152px;height:114px;border-radius:10px;border:1px solid var(--line);background:var(--tint);display:block}
+button.go{width:100%;border:0;font:inherit;font-weight:700;font-size:18px}
+.go+.go,.go.two{margin-top:10px}.go.off{background:none;color:var(--ink);border:1.5px solid var(--ink)}
+.code.why b{font-size:19px;line-height:1.4}
+.bad{background:var(--warn);border-radius:14px;padding:14px 16px;margin-bottom:14px;font-size:16px}.bts{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.bts button{min-height:46px;padding:0 16px;border-radius:12px;border:1.5px solid var(--ink);background:var(--bg);font-weight:600;font-size:16px}.bad .tip{color:inherit}
+.sm{display:inline-flex;align-items:center;min-height:44px;font-size:16px}
+.msg{margin-top:12px;padding:12px 16px;border-radius:12px;background:var(--tint);font-size:16px}
+.msg:empty{display:none}
+.tip{margin-top:12px;font-size:15px;color:var(--mut)}
+.warn{background:var(--warn);padding-block:14px;font-size:16px}
+ol{list-style:none;margin:0;padding:0;counter-reset:n}
+ol li{counter-increment:n;position:relative;padding:12px 0 12px 44px;border-top:1px solid var(--line)}
+ol li:before{content:counter(n);position:absolute;left:0;top:12px;width:28px;height:28px;border-radius:50%;background:var(--ink);color:var(--bg);font-size:15px;font-weight:700;display:grid;place-items:center}
+ul{margin:0;padding-left:1.2em}ul li{padding:4px 0}
+details{border-top:1px solid var(--line)}details:last-of-type{border-bottom:1px solid var(--line)}
+summary{min-height:52px;padding:12px 0;cursor:pointer;font-weight:600}
+details p{padding:0 0 16px;color:var(--mut)}
+.src a{display:block;padding:10px 0;min-height:44px;font-size:16px}
+.ft{margin-top:36px;padding-block:20px 48px;border-top:1px solid var(--line);font-size:14px;color:var(--mut)}
+@media(min-width:700px){.row .in{min-height:100px}.top{padding-top:56px}}
+</style></head><body>
+<div id="app"></div>
+<noscript><p style="padding:20px">请打开浏览器的 JavaScript 再看这个页面。</p></noscript>
+<script>
+// ───────── 邀请码和链接都在这里改，空着的地方，页面会让人私信你要 ─────────
+const C={
+  okx:     {code:'48306500', reg:'https://www.okx.com/cn/join/48306500', bind:'48306500'},  // 欧易：bind 是绑定页要填的数字渠道号；code 是注册用的邀请码；reg 是注册链接
+  binance: {code:'NLLFHU27', reg:'https://www.binance.com/zh-CN/join?ref=NLLFHU27', recall:'https://www.binance.com/join?ref=NLLFHU27', rebind:''}, // 币安：recall 给老用户用，币安要求必须是这种格式；rebind 是后台生成的重新绑定链接
+  bybit:   {code:'40fees',   reg:'https://partner.bybit.com/b/40fees', bind:''}, // bind：补码页只收数字，填数字代理码
+  bitget:  {code:'cpvs0537', reg:'https://partner.bitget.com/bg/7kfrdful'},
+  backpack:{code:'doge',     reg:'https://backpack.exchange/refer/doge'},
+  kraken:  {code:'40doge',   reg:'https://proinvite.kraken.com/rrru/40doge'}
+};
+// 打开 App 的链接。https：苹果和安卓通用；ios / android：放到自己网站后才用得上
+const dp='/webview/webview?type=default&needLogin=true&url='+btoa('https://www.binance.com/zh-CN/activity/referral/bind-ref');
+const APP={
+  okx:    {https:'https://okx.com/ul/J6l2R5'},
+  binance:{https:'https://app.binance.com/?_dp='+encodeURIComponent(btoa(dp)),
+           android:intent('bnc','app.binance.com'+dp,C.binance.reg)},
+  bybit:  {https:'https://bybit.onelink.me/EhY6/08xqivzi'},
+  bitget: {ios:'bitget://app.bitget.com/home/home',
+           android:intent('bitget','app.bitget.com/home/home',C.bitget.reg)}
+};
+function intent(s,p,f){return 'intent://'+p+'#Intent;scheme='+s+';'+(f?'S.browser_fallback_url='+encodeURIComponent(f)+';':'')+'end'}
+
+// 申请理由：每次打开换一句，要对每个来补码的人都成立
+const WHY=['申请绑定返佣','想绑定邀请码，申请返佣','申请绑定邀请码，享受手续费返还','申请补绑邀请码','想补上邀请码，拿手续费返还','申请加入，绑定返佣','希望绑定这个邀请码，返还手续费','注册后补绑邀请码，申请返佣'];
+const PAGE=location.href;
+
+// 提示小窗的分步内容写在每种情况的 p 里，改完运行 python3 build.py 会重做视频。
+// do：一句话  tap：点一个按钮 [类型, 位置, 按钮上的字]  paste：长按粘贴理由 [类型, 提示]  fill：往框里填码 [类型, 提示]  see：看到这行字就对了 [类型, 提示, 字]  say：对客服说 [类型, 提示, 话]
+// 字里的 {码} 会换成邀请码；cl 是邀请码上面那行小字
+const X=[
+{id:'okx',n:'欧易',en:'OKX',bg:'#000',fg:'#fff',v:'注册后可以申请补',
+ area:'欧易不服务的地区包括香港、日本、加拿大等；中国大陆没有写在这份名单里。',
+ s:[
+ {t:'注册了，没填码',h:'打开绑定页，自己填码提交',app:'okx',btn:'打开欧易 App',code:'bind',
+  cl:'邀请码，只填数字',why:1,p:[['do','先登录主账号'],['fill','邀请码照着填'],['paste','理由这一栏，长按粘贴'],['tap','最后点','提交']],
+  steps:['先打开提示小窗，再点按钮打开欧易的「绑定邀请码」页面。','没登录就先登录，要用主账号。','{填}这里要填数字，填字母的码会失败。','24 小时后去看结果：App 首页左上角九宫格 → 账号设置 → 个人资料 → 邀请奖励。能看到新的邀请码，就是补上了。'],
+  need:['做过身份认证','以前没有绑过别人的邀请码','近期没有交易。多久算近期，欧易没有公布','用的是主账号，不是公司或机构类账户','提交后不能撤回。欧易给欧洲用户的说明写着，30 天后才能再交一次，所以先核对再提交','只有部分地区开放，由欧易审核'],
+  alt:['okx.com 打不开，用欧易备用网址','https://oyidl.co/ul/J6l2R5']},
+ {t:'180 天没用过',h:'也从绑定页进，先别自己登录',app:'okx',btn:'打开欧易 App',code:'bind',
+  cl:'邀请码，只填数字',why:1,p:[['do','先登录主账号'],['fill','邀请码照着填'],['paste','理由这一栏，长按粘贴'],['tap','最后点','提交']],
+  steps:['先不要自己打开欧易 App 登录。欧易写明，自己直接登录 App 不算，要从链接进去。','先打开提示小窗，再点按钮进去，登录主账号。','{填}这里要填数字，填字母的码会失败。','24 小时后看结果：App 首页左上角九宫格 → 账号设置 → 个人资料 → 邀请奖励。'],
+  need:['180 天内没有登录、充值、交易、提币，也没有转过账','做过身份认证','只有部分地区开放，由欧易审核'],
+  alt:['okx.com 打不开，用欧易备用网址','https://oyidl.co/ul/J6l2R5']},
+ {t:'还没注册',h:'用链接注册，码会自动带上',reg:1,btn:'去注册欧易',code:'code',
+  cl:'邀请码',p:[['do','先选居住地，\n再填邮箱'],['fill','邀请码填在这里'],['tap','核对好再点','注册']],
+  steps:['先打开提示小窗，再点按钮打开注册页，先选居住地。','看一眼邀请码有没有自动填好。没有就粘贴进去。','注册完再做身份认证。'],
+  need:['一个人只能注册一个账户','邀请码要在注册完成之前填好','中国大陆用户只能用邮箱注册，不支持 +86 手机号']}],
+ q:[['提交后显示不符合条件怎么办？','欧易是系统自动审核，不公布全部条件，客服也改不了结果。先检查三件事：是不是主账号，30 天内有没有交过申请，填的是不是数字。都没问题还是不行，私信我，看能不能走人工申请。'],
+    ['能不能注销重开，换成新的邀请码？','不要这样做。欧易写明这可能算违规，会影响账户和奖励资格。'],
+    ['为什么下单时手续费没有变少？','优惠是交易后再退一部分手续费给你，下单时照常收。现货和合约订单算，直接「买币」「卖币」「闪兑」不算。']],
+ src:[['欧易节点常见问题（2026-12-22 更新）','https://www.okx.com/zh-hans/help/affiliate-faq-eea'],['欧易邀请现有用户的规则（2026-12-21 更新）','https://www.okx.com/zh-hans/help/okx-affiliate-program-rules'],['欧易官方渠道验证：可以查备用网址真假','https://www.okx.com/zh-hans/support-center/channel-verification']]},
+
+{id:'binance',n:'币安',en:'Binance',bg:'#F0B90B',fg:'#14110a',v:'注册后能补，看账户情况',
+ area:'币安 2021 年公告：中国大陆用户的账户只能提现。香港、日本、新加坡和欧洲经济区的居民，不能参加或拿不到返还的手续费。',
+ s:[
+ {t:'注册 30 天内',h:'自己填码就能补',app:'binance',btn:'打开币安 App',code:'code',
+  cl:'邀请码',p:[['do','先登录币安账户'],['fill','邀请码填在这里'],['do','核对没填错，再确认']],
+  steps:['先打开提示小窗，再点按钮打开币安 App。','登录币安账户，照着小窗把邀请码填进去（已经复制好，可以直接粘贴）。','核对邀请码，再点确认。邀请码全部大写，N 后面是两个字母 L，不是数字 1。绑好后不能改。'],
+  need:['注册不到 30 天','没有充值，也没有交易','没绑过别的邀请人','是自己注册的主账户','身份信息 180 天内没有用在别的币安账户上','没有被币安标记为刷量'],
+  alt:['App 里没有直接到补码页，用网页版','https://www.binance.com/zh-CN/activity/referral/bind-ref']},
+ {t:'90 天没用过',h:'不用填码，点链接确认',link:'recall',web:1,btn:'打开币安链接，去确认',code:'',
+  steps:['点上面的按钮，用老账户登录。','看到弹窗后，点「确认绑定」。'],
+  need:['注册超过 90 天','最近 90 天没有交易，也没有用过币安任何产品','从来没有绑过邀请人','这种情况填邀请码没用，只能点链接','币安说这个功能还在测试，不是每个地区都有']},
+ {t:'交易过',h:'可以申请，但门槛很高',link:'rebind',btn:'打开重新绑定申请',code:'code',
+  steps0:['先私信我，拿重新绑定的专用链接。普通邀请链接办不了这个申请。','打开链接登录，核对邀请码，提交申请。','30 天内累计交易满 15 万美元，绑定才生效。'],
+  steps:['点上面的按钮，登录后核对邀请码，提交申请。','30 天内累计交易满 15 万美元，绑定才生效。'],
+  need:['做过身份认证，没有邀请人，是主账户','最近 90 天交易不到 5,000 美元','住的地区不在币安推荐计划的限制名单里','提交后自己不能取消，要找客服','不要为了补码去刷交易量，15 万美元的交易本身就要付不少手续费']},
+ {t:'还没注册',h:'用链接注册，码会自动带上',reg:1,btn:'去注册币安',code:'code',
+  cl:'邀请码',p:[['do','先设好密码'],['see','看到这三个字就对了','已绑定'],['fill','没有就自己填']],
+  steps:['先打开提示小窗，再点按钮打开注册页。','设好密码后会看到邀请码那一栏，显示「已绑定」就对了。没有就粘贴进去。'],
+  need:['邀请码要在注册时填好']}],
+ q:[['注册 30 到 90 天，没交易过怎么办？','币安没有专门说明这段时间怎么补。能走的是「90 天没用过」这一条：先不要交易，也不要用理财等任何产品，等满 90 天再来点。'],
+    ['能不能注销重开？','不建议。币安写明，注销后身份认证可能被限制 30 天或更久，新账户换了邀请人也没有返佣。']],
+ src:[['币安自助补绑说明','https://www.binance.com/zh-CN/support/faq/detail/6233094e540b4ea4ac50387d1518911b'],['币安老用户召回说明','https://www.binance.com/zh-CN/support/faq/detail/a502d59af1f74566a983a6a011aec371'],['币安重新绑定说明','https://www.binance.com/zh-CN/support/faq/detail/185520b0cb3d43d2a1ab0d12ba223d35']]},
+
+{id:'bybit',n:'Bybit',en:'',bg:'#F7A600',fg:'#14110a',v:'注册 14 天内能补',
+ area:'Bybit 不服务中国大陆、香港、美国、新加坡、加拿大等地区。',
+ s:[
+ {t:'注册 14 天内',h:'在 App 里填代理码',app:'bybit',btn:'打开 Bybit App',code:'bind',why:1,
+  cl:'代理码，只填数字',p:[['tap','点左上角','个人资料'],['do','点右上角齿轮，\n进用户中心'],['tap','往下滑，点','加入代理社群'],['fill','代理码照着填'],['paste','原因这一栏，长按粘贴'],['tap','最后点','提交']],
+  steps0:['先私信我，拿数字代理码。40fees 是注册时用的，这一栏填不了。','点上面的按钮，打开 Bybit App。点「个人资料」→ 右上角齿轮 →「用户中心」→「我的信息」→「加入代理社群」。','填上数字代理码，原因那一栏长按粘贴，提交。'],
+  steps:['先打开提示小窗，再点按钮打开 Bybit App。数字代理码是推广人的专用号码，已经复制好。','点「个人资料」→ 右上角齿轮 →「用户中心」→「我的信息」→「加入代理社群」。','照着小窗填数字代理码，原因那一栏长按粘贴，提交。'],
+  need:['注册不到 14 天','没用过别的代理码或推荐码','是主账户，不是做市商或机构账户','这一栏只收数字，填好后不能改','看不到「加入代理社群」，就是账户不符合条件','有些地区因为监管原因不能加入'],
+  alt:['没有 App，用网页版补码','https://www.bybit.com/en/bind-code']},
+ {t:'超过 14 天',h:'一般不能补了，有两种例外',reg:1,btn:'从邀请链接进入 Bybit',code:'code',
+  steps:['第一种例外：2025 年 9 月 1 日以后注册，而且连续 180 天交易不到 1 美元。点上面的按钮进去，登录老账户，再开始交易，账户会重新算到这个邀请链接下。','第二种例外：账户被 Bybit 改到了别的渠道，而且没有邀请人。180 天内还能去补码页提交。','两种都不是，就问 Bybit 客服，不要自己另开账户。'],
+  need:['一个人只能注册一个账户'],
+  alt:['第二种例外，去网页版补码页','https://www.bybit.com/en/bind-code']},
+ {t:'还没注册',h:'用链接注册，码会自动带上',reg:1,btn:'去注册 Bybit',code:'code',
+  cl:'邀请码',p:[['see','邀请码是这个就对了','40FEES'],['fill','没有就自己填'],['do','核对好再注册']],
+  steps:['先打开提示小窗，再点按钮打开注册页。','核对邀请码是不是 40FEES。没有就粘贴进去。','点注册之前要填好。'],
+  need:['一个人只能注册一个账户']}],
+ q:[['朋友给的推荐码能补吗？','不能。注册后只能补代理码，普通用户的推荐码不行。']],
+ src:[['Bybit 补填代理码说明','https://www.bybit.com/zh-MY/help-center/article/How-to-Add-and-Check-Registered-Affiliate-Code'],['Bybit 不服务的地区','https://www.bybit.com/zh-MY/help-center/article/Service-Restricted-Countries']]},
+
+{id:'bitget',n:'Bitget',en:'',bg:'#00E5F2',fg:'#071416',v:'注册后没有补填入口',
+ area:'Bitget 从 2023 年 12 月 1 日起暂停中国大陆新用户注册。它也不服务香港、日本、新加坡、美国、加拿大等地区。',
+ s:[
+ {t:'注册了，没填码',h:'官方没有补填入口，先问客服',app:'bitget',btn:'打开 Bitget App',code:'code',
+  cl:'邀请码',p:[['do','打开在线客服'],['say','问客服这句话','注册时没填邀请码，现在能补 {码} 吗？'],['do','客服说不行，\n就是补不了']],
+  steps:['先打开提示小窗，再点按钮打开 App，进在线客服。','问客服：注册时没填邀请码，现在能不能补 cpvs0537。','客服说不能，就是补不了，老账户可以照常用。'],
+  need:['苹果手机没装 App 时，会弹出打不开网址的提示，点掉就行','有人会说注销后重新注册。注销不能撤回，要先平仓、赎回理财、提走所有币；30 天内同一个手机号、邮箱和证件不能再注册；Bitget 也没有承诺重新注册后邀请码一定算数','不要同时开两个账户']},
+ {t:'还没注册',h:'用链接注册，码会自动带上',reg:1,btn:'去注册 Bitget',code:'code',
+  cl:'邀请码',p:[['see','邀请码是这个就对了','{码}'],['fill','没有就自己填'],['do','核对好再注册']],
+  steps:['先打开提示小窗，再点按钮打开注册页。','邀请码那一栏会自动填好 cpvs0537。','填邮箱或手机号，继续注册。'],
+  need:['一个人只能注册一个账户']}],
+ q:[],
+ src:[['Bitget 注销账户说明','https://www.bitget.com/zh-CN/support/articles/12560603807406'],['Bitget 邀请说明','https://www.bitget.com/zh-CN/support/articles/12560603821820']]},
+
+{id:'backpack',n:'Backpack',en:'',bg:'#D92D2A',fg:'#fff',v:'注册时填，之后一般补不了',
+ area:'Backpack 写明加拿大、日本、新西兰等地区暂不支持，以注册页显示为准。',
+ s:[
+ {t:'还没注册',h:'点一下，码会自动带上',reg:1,btn:'打开 Backpack 注册',code:'code',
+  cl:'邀请码，都是小写',p:[['see','看到这行就对了','doge invited you'],['tap','没看到就点','Have an invite code?'],['fill','邀请码填在这里'],['do','核对好再注册']],
+  steps:['先打开提示小窗，再点按钮。装了 App 会打开 App，没装会打开注册网页。','看到「doge invited you」，就是带上了。','没看到就粘贴 doge，都是小写。'],
+  need:['要在注册时填好']},
+ {t:'填了，没生效',h:'写邮件给官方查',mail:'support@backpack.exchange',btn:'写邮件给 Backpack',code:'code',
+  steps:['发邮件到 support@backpack.exchange。','写清楚注册邮箱、注册日期和当时填的邀请码 doge。','有注册时的截图就一起发过去。'],
+  need:['只适用于注册时确实填过码的人','不要在邮件里写密码或验证码']},
+ {t:'注册了，没填码',h:'一般补不了',none:1,code:'',
+  steps:['Backpack 的规定是注册后一般不能再加邀请码。','做过身份认证的账户，肯定加不了。','没做过身份认证的，可以写邮件到 support@backpack.exchange 问一次。'],
+  need:['不要为了换邀请码再开一个账户']}],
+ q:[],
+ src:[['Backpack 邀请说明','https://support.backpack.exchange/exchange/programs/referrals']]},
+
+{id:'kraken',n:'Kraken',en:'',bg:'#6A2BEF',fg:'#fff',v:'只有新用户能用',
+ area:'Kraken 不服务日本等地区。它的邀请奖励只对部分国家开放，名单里没有中国大陆、香港和日本。',
+ s:[
+ {t:'还没注册',h:'点一下，码会自动带上',reg:1,btn:'打开 Kraken 注册',code:'code',
+  cl:'邀请码',p:[['see','看到这行就对了','code applied: 40doge'],['do','再填邮箱，继续注册']],
+  steps:['先打开提示小窗，再点按钮。装了 Kraken Pro 会打开 App，没装会打开注册网页。','看到「Invite code applied: 40doge」，就是带上了。','填邮箱，继续注册。'],
+  need:['以前从来没有注册过 Kraken，注销过的也不算新用户','奖励和条件以注册页显示为准']},
+ {t:'注册过了',h:'补不了',none:1,code:'',
+  steps:['Kraken 的邀请码只给从来没有注册过的人用。','老账户没有补填的办法，注销后重新注册也不行。'],
+  need:['不要为了邀请码再开一个账户']}],
+ q:[],
+ src:[['Kraken 邀请说明','https://support.kraken.com/cn/articles/kraken-app-referral-program'],['Kraken 邀请条款','https://www.kraken.com/legal/referrals']]}
+];
+
+const L={"binance": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAHAAAABwCAYAAADG4PRLAAAV0klEQVR42u2dWWxc13nHf9+5s6/kDIc7RUmWaydN7NqWt1gSJTmO96S1tTiy2yZBgQApEARB0KcuQYOgL0UQ5KFAUaBAYiexLUdxLNtxbMtaLC/yUsVJ68Sx7IjizhlyOJyFy8y9pw93hqIkipyhRGmGmfMgAfLMvZ7zu//vfOdbzhUucLS2bohh5Ddq9G1YXCewAaEVJER9zBt6Es2whhMojgvyGqbzneHhE/ELuaos50vd3d2e2Vm1GbF2aK23IbIWEacAWus6q8UmXAQNoHUerU+KyEG0esrlsl7t7e2dXmmAjpb2rgdAfV3gVhFRNq86tOXqRwS01paGN8D6wchg3z6gcNEBxtrb/8LQzn9Fcb8gdaWtiDI1WOw3Jf/P8cHBX5fzPaOca7e0r/l7wfihUnJtXWwrDFLJVaB2B4LhTDadeueCFBiLfTKgHJl/V0p9tW4qL71ptSzrP61C4Fvx+PuZihXY3t4eFWU+qpTaUzeXl2copTaKzH46FPK/mE6np8oG2NLS4kfcj4mS++vwLr9J1Vp90u/3PJPNZvPnQF4YvOd7ouS+Orwq2D1qjSi5TynP9xbidY4CW9rXfE2U+kettdSnr6qUeL0/GIpn06m3z+vExGId1xpO5yugI/Upq0qM42Y+vz0eH3hvARN6g9NwOr4rQh1e1e4ViRhOx3fhBuc5AFs74n8J3FNf96p7PQTuKbI6DbC7u9ujLfmGiNTXvapXoYi25Bvd3d2eOYBTeb1JhJvr6qsRr1S4eSqvN80BFNgpIkZ9empGhYbATgBpbW2NodyvAxvqU1NT4wTWzGcUhnsj6LWrz9SApe2/V6kxXYvh3uhA602IcqymX2pZEAkpOpsUqazmVNw8d9Nb+zt7B9raZPiD4W8pkStXE7xwQHHHDcIXt+Vpb1IMJhQTGQ2yeiAW84cZIxgI/wsQXRXwNDQEFZ+7QXh4+xQ3XZ1iTbOF0+FiIGEwkbFWF0QNRiAY/g4inlUBL6C443rhkdtz/PnaNILG783TFbNwOFwMJGyTqlePOXUYgVDDv60Gh6XBr/jcRuGR26f4ZHeG+cnngLdAV7OF0+GxIWZYHRBFPEYg2PDt1aC8uzYKD98+xSfWpFFinQkY8HsKrImZuJwe+hOKyczqcNpqGmBJeXfdKDz82RxXr0kjcn4wfk+BruYCLoeb/qJjozXUcgCxZgFqbXubd98oPHx7jqs60yi1tKp8nkLRsfHYjk3WqmmINQlQF83mPTcJD2/PcVVnBiW67JIrr8eku9nE5Zzn2NQoxJoDaGlonIOX5arOLEqsiuvlfKU10eWmP1675rSmAOoivHtvFh6+PcuVHZUpb2FzauJ2uhkYUySzteed1gxArSESVNx7i7Bne44N7RmU0hdcqepzF+hqNvG43AyOGTWnxJoAqDU0BhX33WybzSs6ivAu0k7A57KV6HG5GYjbEZtagVj1AOfg3SLs2Z5lfVsGpSwudtGc13WmEsdrBGJVAyzBu/8WxZ5tJXialap49LoLdMVMvC43A2MGyXT1h92qFqDWdkro/luFPdszrG/LVuywyDIC13MQ3UUlTlpVDbEqAWoN0ZDi/lukqLxsxQ6L1kLBMtBaMEQvG+LQmMFYFSux6gBqDdGwYStvW4Z1bcV9XkVmUxhI+Hj3wxDZaSfRUL6sKM3Z3mlnzMTndjE0bjA+WZ0Qqwqg1tAUVny+BK81W/GaJyIMjfvY91qQR18y6Is7aYsaxMJ5DKN8iHo+RI+txESq+sxp1QC0NDQX4X1xW4a1rVmkwq2CCCTTXva/GeCnB4SPh00GxiCVnQdRlgGxycTncTE07iCRsuoKXEh5zQ2Kz39GeGhrlrWtWZbTTJqe8vCrd0P8+ICid8TEMGA2r09DjBg0hfMYqjKIXneBjiaTgMfFcNJBYtKqA5wPL9ZgK++hrZllwRMR0lNeXng7xGMvG3w0aM3t30RgtqAZTMDEnBILGIZVsRI7mgr4vUUlVgnEywpQa2hpVHzhM8LurRnWtixPeZNTXl54K8CjLxt80G8uaFpnC5qBhGYi46I14iAWnq14TbSVaBHwOhkedxCfuPwQ1WVf9xqFWz5RoLsla1fpLAPeL48F+dHLDv7Qb57XwVACuRnNod9Y/PBFN7/+KEw+b1QUabG0EAlOce36WbqbBSVy2asxq2ANFAIeg84mIezPV+DhCamcl1++FeTRlxUfDphLflcE8kUlJjNOWiMGsYYCjjLNqRIYSfp46bifw7+BZNq67C7pZQUoApkpzalRRcF00dWkCAfyyJJmVEhlPTz/dpDHXlZ82G+WrSQRyJsUzanbhhjO4zDMRTcISmBkwsf+N0I8ccj2cOtOTHFCs1OaU3GhYLqLSpxdFEgq6+X5ovI+GjQrDjiLQMGE/rhmIuukpdGgOXx+JYrA6ISPZ94I8uRhxR+HzKoJclfFNkIEstOaU6PYSowpwoHZcxdoEVJZL88dC/LoAcXHg+YF3XMOYsZFS6OD5gXMqVK22XzmjSBPHlGcHCpUVYbikgC0io0mpYlbFGJcyM8p8XQITBAmMh6efyvIj16yVbCUh2tZtlVc7J4FE/oTmmRJiQ15nIaJRlACw0kfv3gjyN7DwsnhpZUnCNYlTEOtOECtoT2quGadwjCEiaw+70ojRU+xdwQKppuOJqHBP4tSkMx4ea4I7+QS649pQTSs+NRahdelSGY0nGdSRcA0oS+umci6aG6wHRuXw2Io6eMXrwfZe8QODCwGxS60Em662sDrVkxkNZa18iBXFGAJ3oOb4JHbZ4k1KPpGjbIgnhwtQowKljb45dtBfviiPZGLqr3YmXTvLcJf35GnMyb0J+zc3vn6IkTA1NA3qkllncTCDkzLwXPHAjx5WDhVBrygT3HXjYqv3DnDujZhJGkQT608xBUBWDpWrb3J4IHNsGNzhg2dadY0a9wOJ31xu/ZkMdM2VVRidtrNyRE3Tx6WsuHdd7NdN/PptZN0NdnB6P6EYjxdMscLmT5buX1xzXjaye9OuXj5OGUpL1SE9+U7p7i6a5I1zbOE/G5GkgaJFYa4YgpsbzJ4cJNmx+YMHU1ZO5LhKtDdYuFxuulL2KZtMSXO5DV/6Nf89o8wNmktumk+DU/x8PYcV7RnUFh4PXYw2u+1ywcXy7LbB8zZED/o03Y30xIWJuwvKu8uO29piIXLadLZlCfssyHGJ1cO4kUHqDV0NBns3AwPbrHhzR9el0lXi4nX5ZpT4qLrmWlvvheFN5e9V+zZlmN9e/qMvaRvLgTmpi++RKlEEaKll/6d4UBJeVnWtdq1OqXhcpp0NOUJ++0AeDylMVcA4kUFqLHh7diseXBzmvZoDvS50U2vyy5v97pdnBpxMJHVi7r7S3m4kaCdydizLcf6tsyC/RGltFDQNw/iIo6NlKG8u28SvnxXjnUtZ8Kbg+gw6YrlCfldjCQdJFYA4kUBqLHDmB1NBju32PDaorlFVeN1mXQ1a3weJ72jdnn7crYnkaAdDN+zNce6tsX7IzwuG2LA56KvZE4rdPlt5Rncc7PwpTtzrD0PvNJwGhZdsdNKTExcXIgXBaAS6IzZ8B7YlKY1kisrROh1FeiK2Uo8Meggnassuh8NKb5wm+KhrTnWtWVQLF03452nxP6E7e5XEpCOhBT33qT4mzuWhjcH0WHR0VSgwe9iNOWYc2yqAqClwe8WPn+r4ovbJ2mP5ipKCPk9BRoDivGMi/d7y1zsNSgl3HWjwSOfzXFFR7osePPNaXuTibY8vN8rZKd1WYpQSui51uDv7p5ifVu6LHil4XaYdMbyOBxuPho0GEtZF0WFFyWdpIG8KeQLquKaEa2FSgvktcy/p1RcJ6q1MDVjMJ4RClZl/8MF0w6Gay0VJyIKpjCbF6yLmIO6YAWWwlEjScG03HTGhFDZaSEhnvLy3LEAT78O6Vx5T2XpI0PjMJN30R41iIRml6w8k+Kfg2M+nno1yDOvw3jaKhuE1hCfgMkpF2uahcZgAVVGDlME0jk3L/1PA08cNjgxaFYPwNLITGv6Rm2IXTHKgCjEU3ao6rEDwnCy8h81PWsHwKfzLtojisZgHkMtLKn58Pa+GmTfERhKmhU7MTN5TX8cUjkXa5oVkWB+UYg2PBcvvtvAYwcM3u81Mc0qc2JKE2QHo6FguemKaTtBKwuZXCGR8vL060F+fEAYGjOXrf7pvObUqCaVc9Pa4FiwaEmK9xxI+Hjq1RA/OwrD4+aige7F7jmb1/Qn7LDbmhZFJFhYsNrtbHi/6y1U5zbi7IxCXxxM00NXEwtk2YVEyq7b/MkrwtDY0tGOpbIY03kYiEMy7SIWdtDScLreRYrr5UDCz94jIfYd1QwnzbL2eue7rw0RBsaEiYxtTs+GWDKbv3qngcdeMfj9KbP6N/JzEGc0faUEbUwIB0sJWnvN+9mrQR4/KAwmlk7PeFyCw6EwzcVDYLYqYCLjornBQUskj6FM0Ir+RGAO3sj40vcM+hRul1Cwzu8Vl+45kIDxjIvuFkUkYKtfBCZL8A4YfNBnYpq6NkJp881pX4Jibg8a/AXiE/b68/gh22wuFSSONSr+6jaDa9YrRiYgk9Pnlc1c+eA4JDMumsMGrZE8AwkfTx4J8vOjFiPJpZ2kBr9ixxZh67XCRNYgPrH0gzMwZt9zTYutxMy0ixfeDvPjEjxL114wu2RO+xN2gtbjcnHguIcnyoInxBoMdm5R7N6a4foNMzQEnQyMORaNnZYgDo1pUjkn+YKXI//r5unXWBKexm7f3rFF2L0tyw1X5gj7nAwlHeVBLJYsRkIu3vq9j5+8YvCHFYYHIK3t3StaGFfqd1jbohhJavoS5pJrT3ODwY4e2LEpQ2csi4gmmfZy8L0A//2Cgw8HzEVfvmVpCHoVTWEhOwPx5NJmsyFgsHML7OrJ0NWcwxCLVM7DwV+H+NHLBr/9uLDoHldrCHiF9e2KySz0x00KZo0ndEtPaG5aMzRmMTmtF4VnWdASUezsUezYXIRX3OZ7XCadMZMGv51PHEsv7Skm05pcGVGWhoBiV4+wqyfDmuZcsRvKjp12RAv4PE4Gxxbviyg5NkPjes5KXIqyiktSEyOydLTD0tAaUezaotixOU1n07lV2m6nDTEccNIfdzA2ubg5lTK2CY1Bxa6tsKsnR1dzDsWZR5Z4XCZtUQuv0+7aHZtcHKKSS9uWXRVVaZYFrVGDnT3Cg5tLOcSF4bidBTqbLMJ+JwMJg0Rq+eG/aNCwlbclO6f2hT7ndRVob7Lwup0MjhmLPjiXelx2gJaGtqjBri0sCe9sJYbmIFYYSy02ke7sKa55sdySxcT+YlLY63YxOO5YVIl/MgAtDR1RxY455WXKjkva0f0CIb+LwTHbUyxXeU0Nip09wu6eDB1NOQSrrO/5S72CbhdDSQdjqT/x5hZbCYpr15u0R3OILr83SaMJeGb47HWTfOnOAp9aZyy5zmoNsbDBri3CQz0Z2qNZFFZFD1w0PMWNfzbDFW315ha7EswEp8OgPaKIhGYrTtHMOTZ+B0NjTkbPY05L25PSVqEtml30aMoFn3aBRMrHwff8HPmtMDZpXfYq7cve3JKb0fTHham8i/aoIhLKoyrMD9q1JybhgIPhcYPRiXPhtTQa7OzR7N6apS2aK6OBZgF4k16ePxbip4cUHw4UqqJXviqaW3IzdkxxetZNR0SIhPIVq8PpOL1PHBp3MJrUcwVVrY0GO7bA7p4MrY25ZSvvubdC/PSg4sRgoWoOOqia5hZbiTA166Y9KkTDs6gKZ6kEsTHgYHDcwciEnqe8DC2RqWXBi6d8PHcsyOOHqgte1QAsQZyetTMKU7NuOqLFZGmF57vYRbW2ObW0g55rNLt7MrQ0Ls9sxlNenj0W5vFDio+rDF5VATwbYm7GVmIklC8WD0lFSmyLmFy3QXP9hmliy4Q3mvLx7JshG95QoX5SU0UQ4zbEjqgqnrRUGUS30yTsn8XvzVcMTwQSEz72vxnkicPCx0Nm/ay05UDsi0O2pMRlmNPluPhSNJvPvGm3Up8cNuunFS4X4kzeTgrnZuzKs2gZlWcXes/4hI9n3gjz+CHh5IhZ9ccvV/V5oSIwU1RibsZNe5Msy5yWe6/RCR+/eD3E44fh1EhtvPGs6k/sLVWe9cftXsGOqBBdhjldLBo0H94Th+DUqFkzh5/XxJnZJXNagti+TMdmIXhge5s/fz3EE4ehb7S23jVYM6fWz62JRYhtUUVTaPlKLBbJMZLy8fRrYZ44BH2jVk3BqymAJYizRYiZqRLE5Tk2Ujx16eevhXjysF3DUmvwag7gfIj9iSLEiCJa4RGSIIxO+Nj3Wpi9RXi1+jq6mnx30nyI6Sk3bRGDWHi27DVxdMLHz46G2HtEGIib9ZdfXVbHJqHJTLlpbTSINcyet9GkVFc1kvSxr2g2BxNF5dXw6+cc1PBQxXPWDhw30Xh5BLhm/SSGmGcEz0rNLcPjNrynjmgGE6vjzdY1/wbP+T0Kk1mXfVxW45mOzdxB6EfnwVstL9FF6xQi4VqHmJ6yeOU90HgBuHZ9yj5WWcPgmL3mPXVEMzhm1rTJPGNonTICwfBXEKn515CX1sTBMc1k1k1zo0FrQ4HBcS/7jgZ56lXmlLda+AF9Di2cUCJXal37LwVWxQNkD75ngngYSjr5aFCx7+jqgyciWOgTDoHjGu5eLY+kEshMWxz+jeaDPkV6SjOctFaP2SxZT9sBO+5A5CjaKoA4VhPEdE4zmbVVp1YZPJugVUDkqMKceQfk5Gr7fSL2aburEp79C09izryjhoeH4xr9isiq/aWrD50IGv3K8PBwXBXt6V6ttVmfmlrZPWhTw14o9kZ4nXJUa47VVVgj6tMc8zrl6BzA3t7eaVH6+3o17CVWv/q0KP393t7e6TmAAMMDsaeB5+sqrG71Ac8XWQFgnP7PQ5bXE/g/UcYuKMaj6qPaEI6b+cLf5nIfDC4AEHK59Ig/GMoqUXezqiJOq0J9WmP9w+hI//75/26c/cFsOvVuMBBuEyU31Ketikynpf9reOjUtzmrB3ahDl3Lsqa/qS39bH09rBKv09LPWtb0N+HcdmJjoS9ls9l8KOR/UWv1CVFyVX0aLyu8/UryXx4eHl7wPA7jfF9Op9NTXm/HfmQmqpTaWF8SLyk6O9tgWf9pFQJfHRn5OHX+T5ZxtZb2NV8D+Y4SaaxvFVdedZbWSdD/NDJ46j9Y4twHo5yLZtOpt31B/69Eqw4UV9XXxhVyVASw2G9J/kujg2d6mxeiwPnD0dLe9QCorwvcKiJKl16UVB/LNJWgtbY0vAHWD0YG+/YBhfKvsIzR3d3tmZ1VmxFrh9Z6GyJrEXEKUDexZTgmAFrn0fqkiBxEq6dcLuvVUnisskfgAkdr64YYRn6jRt+GxXUCGxBaQUJ1XPOHnkQzrOEEiuOCvIbpfGd4+ET8Qq76/+/yrIdXX5YPAAAAAElFTkSuQmCC", "okx": "data:image/png;base64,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", "bybit": "data:image/png;base64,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", "bitget": "data:image/png;base64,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", "backpack": "data:image/png;base64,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", "kraken": "data:image/png;base64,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"};
+{
+const ua=navigator.userAgent, IOS=/iPhone|iPad|iPod/.test(ua)||(/Macintosh/.test(ua)&&navigator.maxTouchPoints>1), AND=/Android/.test(ua), HM=/OpenHarmony|HarmonyOS/.test(ua), PC=!IOS&&!AND&&!HM;
+let framed=true; try{framed=self!==top}catch(e){}
+const inapp=/MicroMessenger/i.test(ua)?'微信':/ QQ\//.test(ua)?'QQ':/Weibo/i.test(ua)?'微博':/Telegram/i.test(ua)?'Telegram':/Twitter/i.test(ua)?'X':'';
+const V={"okx-0": "v/okx-f2c7e72c.mp4", "okx-1": "v/okx-f2c7e72c.mp4", "okx-2": "v/okx-8c9c0187.mp4", "binance-0": "v/binance-8ddeccf9.mp4", "binance-3": "v/binance-3b429016.mp4", "bybit-2": "v/bybit-2f30c7c2.mp4", "bitget-0": "v/bitget-3c19769c.mp4", "bitget-1": "v/bitget-eb76a4da.mp4", "backpack-0": "v/backpack-6fdf655e.mp4", "kraken-0": "v/kraken-015ea58b.mp4"};
+// 能不能开小窗。苹果先看它自己的接口，更准
+const canPip=(()=>{const v=document.createElement('video');if(v.webkitSupportsPresentationMode&&v.webkitSetPresentationMode)return v.webkitSupportsPresentationMode('picture-in-picture');return !!(document.pictureInPictureEnabled&&v.requestPictureInPicture)})();
+// 苹果手机上，别的 App 自带的网页没有 Safari 这个标记
+const webview=IOS&&!/Safari\//.test(ua), standalone=!!navigator.standalone;
+let pipErr=canPip?'':'NotSupported'; // 小窗开不了的原因，空的就是能开
+const pipWhy=()=>{
+  const app=IOS?'Safari':'Chrome';
+  const where=inapp?`你是在${inapp}里打开的，这里开不了小窗。`:standalone?'从主屏幕图标打开的网页，开不了小窗。':framed?'这个页面嵌在别的网页里，小窗开不了。':webview?'你是在别的 App 里打开的，这里开不了小窗。':pipErr==='NotAllowedError'?'手机没让小窗打开，再点一次试试。':'这个浏览器开不了小窗。';
+  return where+(PC?'':`点「复制网址」，打开 ${app}，粘贴到地址栏再试。`)};
+// 每次打开换一句理由，尽量不和上次一样
+const reason=(()=>{let k='why',n=-1;try{n=+(localStorage.getItem(k)??-1)}catch(e){} let i=Math.floor(Math.random()*WHY.length);if(i===n)i=(i+1)%WHY.length;try{localStorage.setItem(k,i)}catch(e){} return WHY[i]})();
+const box=document.getElementById('app'), pick={}; let timer;
+const appLink=k=>{const a=APP[k]; if(framed||PC) return a.https||''; return (AND&&a.android)||((IOS||HM)&&a.ios)||a.https||''};
+const ext='rel="noopener"';
+
+function home(){
+  document.title='补邀请码';
+  box.innerHTML=`<header class="in top"><h1>没填邀请码，怎么补？</h1><p>选你用的交易所。</p></header>`+
+  X.map(x=>`<a class="row" href="#${x.id}" style="background:${x.bg};color:${x.fg}"><div class="in"><img src="${L[x.id]}" alt=""><div><b>${x.n}</b><span>${x.v}</span></div><i aria-hidden="true">›</i></div></a>`).join('')+foot();
+}
+function foot(){return `<footer class="in ft"><p>规则核对日期：2026 年 12 月 25 日，以交易所官网为准。页面上的邀请码和链接是推广链接。这个页面不会问你要密码、验证码或证件。</p></footer>`}
+
+function view(x){
+  const i=Math.min(pick[x.id]||0,x.s.length-1), s=x.s[i], c=C[x.id];
+  const code=s.code?c[s.code]:'', num=s.code==='bind', lab=!num?'邀请码':x.id==='okx'?'邀请码（数字）':'数字代理码';
+  const url=s.app?appLink(s.app):s.mail?'mailto:'+s.mail:s.link?c[s.link]:s.reg?c.reg:'';
+  const dead=!url, off=s.app?(PC?'请用手机打开这个页面':'这个预览里打不开 App'):'链接待补';
+  const has=s.p?V[x.id+'-'+i]:'', vid=pipErr?'':has, bad=!!(has&&pipErr), why=s.why?reason:'', nb=t=>t.replace(/&/g,'&amp;');
+  const tgt=s.reg||s.web||framed?' target="_blank"':''; // 去注册网页时另开一页，小窗才不会跟着关
+  let st=s.steps0&&(s.link?!c[s.link]:!code)?s.steps0:s.steps;
+  if(!vid) st=st.map(t=>t.replace('先打开提示小窗，再点按钮','点按钮').replace('照着小窗',''));
+  st=st.map(t=>t.replace('{填}',vid?'邀请码照着小窗手打进去，理由那一栏长按粘贴，点「提交」。':'先粘贴邀请码。再回到这个页面点「复制理由」，回欧易粘贴，点「提交」。'));
+  document.title=x.n+' 补邀请码';
+  box.innerHTML=`<header class="hd" style="background:${x.bg};color:${x.fg}"><div class="in">
+    <a class="back" href="#home">‹ 全部交易所</a>
+    <div class="nm"><img src="${L[x.id]}" alt=""><div><h1>${x.n}</h1><p>${x.v}</p></div></div>
+    <div class="tabs" role="group" aria-label="你的情况">${x.s.map((t,j)=>`<button type="button" id="tab-${x.id}-${j}" data-i="${j}" aria-pressed="${j===i}" ${j===i?`style="background:${x.fg};color:${x.bg};border-color:${x.fg}"`:''}>${t.t}</button>`).join('')}</div>
+  </div></header>
+  ${inapp&&!bad?`<div class="warn"><div class="in">你是在${inapp}里打开的，App 可能打不开。点右上角的「…」，选「在浏览器打开」，再点下面的按钮。</div></div>`:''}
+  <main class="in main"><h2>${s.h}</h2>
+  ${s.code?`<div class="code"><div><small>${lab}</small><b class="${code?'':'no'}">${code||'私信我要'}</b></div>${code?`<button type="button" id="copy">复制</button>`:''}</div>`:''}
+  ${why?`<div class="code why"><div><small>${x.id==='okx'?'申请理由':'原因'}，已经替你写好</small><b>${why}</b></div><button type="button" id="cpwhy">复制理由</button></div>`:''}
+  ${bad?`<div class="bad" id="bad"><p>${pipWhy()}</p><div class="bts">${PC?'':'<button type="button" id="cpurl">复制网址</button>'}${canPip?'<button type="button" id="again">再试一次小窗</button>':''}</div><p class="tip">不换也能补：先贴邀请码${why?'，再回来复制理由':''}。${pipErr!=='NotSupported'?`（${pipErr}）`:''}</p></div>`:''}
+  ${vid?`<div class="pip"><video id="vid" muted loop playsinline webkit-playsinline preload="auto" aria-label="提示小窗的预览"></video><p>打开 App 后，这个小窗会浮在上面，一直显示邀请码和怎么填。</p></div>
+  <button type="button" class="go" id="pipb">1　打开提示小窗</button>`:''}
+  ${s.none||(s.link&&dead)?'':dead?`<div class="go two" aria-disabled="true">${vid?'2　':''}${s.btn}（${off}）</div>`:`<a class="go two${vid?' off':''}" id="go" href="${nb(url)}"${tgt} ${ext}>${vid?'2　':''}${s.btn}</a>`}
+  ${s.app?(c.reg?`<a class="alt" id="reg" href="${c.reg}" ${ext}>没有 App，去注册</a>`:`<div class="alt" style="border-style:dashed">没有 App，去注册（链接待补）</div>`):''}
+  <div class="msg" id="msg" role="status"></div>
+  ${s.alt?`<p class="tip"><a class="sm" href="${s.alt[1]}" ${ext}>${s.alt[0]}</a></p>`:''}
+  ${s.app||(s.reg&&/backpack|kraken/.test(x.id))?`<p class="tip">点了没反应？如果是在微信、Telegram 或 X 里打开的，点右上角选「在浏览器打开」，再点一次。苹果手机用 Safari，安卓手机用 Chrome 最稳。</p>`:''}
+  <h3>怎么做</h3><ol>${st.map(t=>`<li>${t}</li>`).join('')}</ol>
+  <h3>要注意</h3><ul>${s.need.map(t=>`<li>${t}</li>`).join('')}${x.area?`<li>${x.area}</li>`:''}</ul>
+  ${x.q.length?`<h3>常见问题</h3>${x.q.map(q=>`<details><summary>${q[0]}</summary><p>${q[1]}</p></details>`).join('')}`:''}
+  <h3>官方说明</h3><div class="src">${x.src.map(a=>`<a href="${a[1]}" ${ext}>${a[0]}</a>`).join('')}</div>
+  </main>${foot()}`;
+  const say=t=>{const m=document.getElementById('msg'); if(m) m.textContent=t};
+  const old=t=>{try{const a=document.createElement('textarea');a.value=t;a.style.cssText='position:fixed;top:0;opacity:0';document.body.append(a);a.select();a.setSelectionRange(0,t.length);const ok=document.execCommand('copy');a.remove();return ok}catch(e){return false}};
+  const copy=t=>{if(!t)return Promise.resolve(false);try{return navigator.clipboard.writeText(t).then(()=>true,()=>old(t))}catch(e){return Promise.resolve(old(t))}};
+  const btn=(id,t,name)=>{const b=document.getElementById(id);if(b)b.onclick=()=>copy(t).then(ok=>{if(ok){const w=b.textContent;b.textContent='已复制';setTimeout(()=>{b.textContent=w},1500)}say(ok?name+'已复制。':'没复制上，请长按自己复制。')})};
+  box.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>{pick[x.id]=+b.dataset.i;view(x);document.getElementById(b.id).focus({preventScroll:true})});
+  btn('copy',code,lab); btn('cpwhy',why,'理由'); btn('cpurl',framed?PAGE:location.href,'网址');
+  const ag=document.getElementById('again'); if(ag) ag.onclick=()=>{pipErr='';view(x);say('再点一次「打开提示小窗」。')};
+  const go=document.getElementById('go'), v=document.getElementById('vid'), pb=document.getElementById('pipb');
+  let on=false;
+  if(v){
+    const std=!!(document.pictureInPictureEnabled&&v.requestPictureInPicture), wk=!!v.webkitSetPresentationMode;
+    const isOn=()=>v.webkitPresentationMode==='picture-in-picture'||document.pictureInPictureElement===v;
+    const mode=a=>{ if(!pb.isConnected||a===on) return; on=a; clearTimeout(timer);
+      pb.textContent=a?'小窗已打开，再点一次关掉':'1　打开提示小窗'; pb.classList.toggle('off',a); if(go) go.classList.toggle('off',!a);
+      if(!a) v.muted=true;
+      say(a?(go?'小窗打开了，接着点第 2 步。':'小窗打开了。')+'小窗可以拖到旁边，用完点叉关掉。':'') };
+    for(const e of ['enterpictureinpicture','leavepictureinpicture','webkitpresentationmodechanged']) v.addEventListener(e,()=>mode(isOn()));
+    v.addEventListener('ended',()=>v.play().catch(()=>{}));
+    const src=u=>{ if(!v.isConnected) return; v.src=u; v.load(); v.play().catch(()=>{}) };
+    // 整段先下载好再放，切到别的 App 后就不用再联网
+    fetch(vid).then(r=>{if(!r.ok)throw 0;return r.blob()}).then(b=>src(URL.createObjectURL(new Blob([b],{type:'video/mp4'}))),()=>src(vid));
+    const fail=e=>{ clearTimeout(timer); if(isOn()||!pb.isConnected) return; pipErr=(e&&e.name)||'Timeout'; view(x); document.getElementById('bad')?.scrollIntoView({block:'center'}) };
+    const native=()=>{ try{v.webkitSetPresentationMode('picture-in-picture')}catch(e){fail(e)} };
+    // 必须在点击里直接调用，手机才让开小窗。先用标准接口，被拒绝再用苹果自己的接口
+    const ask=()=>{ try{ std?v.requestPictureInPicture().then(()=>mode(true),e=>{ if(!wk) return fail(e); native(); clearTimeout(timer); timer=setTimeout(()=>fail(e),1500) }):native() }catch(e){fail(e)} };
+    pb.onclick=()=>{ clearTimeout(timer);
+      if(isOn()){ if(wk) v.webkitSetPresentationMode('inline'); else document.exitPictureInPicture().catch(()=>{}); return }
+      v.muted=false; const pl=v.play(); if(pl) pl.catch(()=>{v.muted=true;v.play().catch(()=>{})});
+      if(v.readyState>0){ ask(); timer=setTimeout(fail,3000) }
+      else{ say('小视频还在加载，请等两秒。'); // 没加载好时叫不出小窗，加载好再让他点
+        const t=setTimeout(()=>fail({name:'VideoNotLoaded'}),12000);
+        v.addEventListener('loadedmetadata',()=>{clearTimeout(t);say('好了，再点一次「打开提示小窗」。')},{once:true}) } };
+  }
+  if(go) go.onclick=()=>{ // 先复制，再让链接自己打开 App。小窗开着时码看得到，所以复制理由
+    clearTimeout(timer);
+    const w=why&&(on||!code), done=copy(w?why:code);
+    timer=setTimeout(()=>{ if(document.hidden) return;
+      done.then(ok=>say((ok?(w?'理由':lab)+'已复制。':'')+(bad&&why?'贴好邀请码后，回到这里点「复制理由」。':'')+(s.app?(c.reg?'App 没有打开的话，点「没有 App，去注册」。已经有账户的，在打开的网页上登录，不要再注册一个。':'App 没有打开的话，先安装 App 或用网页版。'):'')));
+    },1800);
+  };
+}
+function route(){clearTimeout(timer);const x=X.find(x=>'#'+x.id===location.hash);x?view(x):home();scrollTo(0,0)}
+addEventListener('hashchange',route);route();
+}
+</script></body></html>
