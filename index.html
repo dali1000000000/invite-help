@@ -64,7 +64,7 @@ details p{padding:0 0 16px;color:var(--mut)}
 const C={
   okx:     {code:'48306500', reg:'https://www.okx.com/cn/join/48306500', bind:'48306500'},  // 欧易：bind 是绑定页要填的数字渠道号；code 是注册用的邀请码；reg 是注册链接
   binance: {code:'NLLFHU27', reg:'https://www.binance.com/zh-CN/join?ref=NLLFHU27', recall:'https://www.binance.com/join?ref=NLLFHU27', rebind:''}, // 币安：recall 给老用户用，币安要求必须是这种格式；rebind 是后台生成的重新绑定链接
-  bybit:   {code:'40fees',   reg:'https://partner.bybit.com/b/40fees', bind:''}, // bind：补码页只收数字，填数字代理码
+  bybit:   {code:'40fees',   reg:'https://partner.bybit.com/b/40fees', bind:'36488'}, // bind：补码页只收数字；36488 是 40fees 这个链接跳转后带的 affiliate_id
   bitget:  {code:'cpvs0537', reg:'https://partner.bitget.com/bg/7kfrdful'},
   backpack:{code:'doge',     reg:'https://backpack.exchange/refer/doge'},
   kraken:  {code:'40doge',   reg:'https://proinvite.kraken.com/rrru/40doge'}
@@ -203,7 +203,7 @@ const L={"binance": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAHAAAABwCAYAA
 const ua=navigator.userAgent, IOS=/iPhone|iPad|iPod/.test(ua)||(/Macintosh/.test(ua)&&navigator.maxTouchPoints>1), AND=/Android/.test(ua), HM=/OpenHarmony|HarmonyOS/.test(ua), PC=!IOS&&!AND&&!HM;
 let framed=true; try{framed=self!==top}catch(e){}
 const inapp=/MicroMessenger/i.test(ua)?'微信':/ QQ\//.test(ua)?'QQ':/Weibo/i.test(ua)?'微博':/Telegram/i.test(ua)?'Telegram':/Twitter/i.test(ua)?'X':'';
-const V={"okx-0": "v/okx-f2c7e72c.mp4", "okx-1": "v/okx-f2c7e72c.mp4", "okx-2": "v/okx-8c9c0187.mp4", "binance-0": "v/binance-8ddeccf9.mp4", "binance-3": "v/binance-3b429016.mp4", "bybit-2": "v/bybit-2f30c7c2.mp4", "bitget-0": "v/bitget-3c19769c.mp4", "bitget-1": "v/bitget-eb76a4da.mp4", "backpack-0": "v/backpack-6fdf655e.mp4", "kraken-0": "v/kraken-015ea58b.mp4"};
+const V={"okx-0": "v/okx-f2c7e72c.mp4", "okx-1": "v/okx-f2c7e72c.mp4", "okx-2": "v/okx-8c9c0187.mp4", "binance-0": "v/binance-8ddeccf9.mp4", "binance-3": "v/binance-3b429016.mp4", "bybit-0": "v/bybit-8cc9aafb.mp4", "bybit-2": "v/bybit-2f30c7c2.mp4", "bitget-0": "v/bitget-3c19769c.mp4", "bitget-1": "v/bitget-eb76a4da.mp4", "backpack-0": "v/backpack-6fdf655e.mp4", "kraken-0": "v/kraken-015ea58b.mp4"};
 // 能不能开小窗。苹果先看它自己的接口，更准
 const canPip=(()=>{const v=document.createElement('video');if(v.webkitSupportsPresentationMode&&v.webkitSetPresentationMode)return v.webkitSupportsPresentationMode('picture-in-picture');return !!(document.pictureInPictureEnabled&&v.requestPictureInPicture)})();
 // 苹果手机上，别的 App 自带的网页没有 Safari 这个标记
